@@ -61,6 +61,13 @@ Simple variable system for java
   }
 ```
 
+Once you have it installed you can use it like so:
+
+## No longer maintained
+
+This library gets no more fixes. The published versions stay available, so existing builds keep working. For settings
+stored in a file, `java.util.Properties` from the JDK does the job without a library.
+
 ## License
 
 [![Apache License 2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
